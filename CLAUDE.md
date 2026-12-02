@@ -42,3 +42,17 @@
 The bottle silhouette, label, and mark must stay original. "1942" is used as a
 number. Never reproduce Diageo's Don Julio wordmark, logo, or trade dress —
 _Hermès v. Rothschild_ settled that "it's art" is not a defense.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs are GitHub Issues on `nirvanavision-ai/1942`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root, created as terms and decisions come up. See `docs/agents/domain.md`.
